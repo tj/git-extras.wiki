@@ -23,8 +23,3 @@ One-liner:
 $ (cd /tmp && git clone --depth 1 https://github.com/tj/git-extras.git && cd git-extras && sudo make install)
 ```
 
-Install in custom location
-
-```bash
-$ DESTDIR=/my/custom/path PREFIX=/my/custom/path make install
-```
