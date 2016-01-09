@@ -1,5 +1,3 @@
-## `git-extras` Release Plan
-
 ### Frequency
 Aim for a new release on the last Monday of each month.
 
