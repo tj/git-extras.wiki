@@ -1,1 +1,0 @@
-Moved to [tj/git-extras:Commands.md](https://github.com/tj/git-extras/blob/master/Commands.md)

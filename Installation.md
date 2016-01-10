@@ -1,1 +1,0 @@
-Moved to [tj/git-extras:Installation.md](https://github.com/tj/git-extras/blob/master/Installation.md)
