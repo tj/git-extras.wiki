@@ -7,7 +7,7 @@ January 25, 2016
 ### Release Checklist
 - [ ] move all pending issues/PRs to next release milestone
 - [ ] think of a neat release name
-- [ ] look through all commits and create a list of changes for the release post
+- [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
   - attribute all contributors
 - [ ] update `AUTHORS`
   - run `git authors` and update `Patches and Suggestions` section
