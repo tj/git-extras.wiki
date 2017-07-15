@@ -10,7 +10,7 @@ January 25, 2016
 - [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
   - attribute all contributors
 - [ ] update `AUTHORS`
-  - run `git authors` and update `Patches and Suggestions` section
+  - run `git authors --no-email` and update `Patches and Suggestions` section
     - remove any repeat users and any users from the `Maintainers` and `Development Lead` section
 - [ ] update `History.md`
   - run `git changelog`
