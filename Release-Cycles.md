@@ -1,8 +1,8 @@
 ### Frequency
-Aim for a new release on the last Monday of each month.
+Aim for a new release every half year.
 
 ### Next Projected Release
-January 25, 2016
+August, 2019
 
 ### Release Checklist
 - [ ] move all pending issues/PRs to next release milestone
