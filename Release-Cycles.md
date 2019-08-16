@@ -9,7 +9,6 @@ August, 2019
 - [ ] think of a neat release name
 - [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
   - it could be done with script: https://gist.github.com/spacewander/13e18cf150b96c69ec69df0056286738
-  - TODO: handle https://github.com/tj/git-extras/commit/a214c93ad4f574e88292192bbd0392b26dc407ce manually
 - [ ] update `AUTHORS`
 - [ ] update `History.md`
   - run `git changelog`
