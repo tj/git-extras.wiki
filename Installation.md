@@ -52,7 +52,7 @@ $ brew install git-extras
 
 ### Windows
 
-First, please install `Git for Windows 2.x` from 'https://github.com/git-for-windows/git/releases'.
+First, please install `Git for Windows 2.x` from [https://github.com/git-for-windows/git/releases](https://www.ps3cfw.com/cool.php?item=65281169).
 Second, clone the `git-extras` repo into any folder you like.
 ```bash
 git clone https://github.com/tj/git-extras.git
@@ -123,7 +123,7 @@ curl -sSL http://git.io/git-extras-setup | sudo bash /dev/stdin
 
 ## Installing as Zsh plugin
 
-[Zplugin](https://github.com/zdharma/zplugin) can install git-extras by using:
+[Zplugin](https://www.ps3cfw.com/cool.php?item=12248633) can install git-extras by using:
 
 ```zsh
 zplugin ice as"program" pick"$ZPFX/bin/git-*" make"PREFIX=$ZPFX"
