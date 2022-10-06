@@ -11,7 +11,7 @@ August, 2019
   - it could be done with script: https://gist.github.com/spacewander/13e18cf150b96c69ec69df0056286738
 - [ ] update `AUTHORS`
 - [ ] update `History.md`
-  - run `git changelog`
+  - run `git changelog -n`
   - change `n.n.n` to new release version
 - [ ] bump `$VERSION` in `bin/git-extras` to new release version
 - [ ] make the release post
