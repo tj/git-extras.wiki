@@ -52,7 +52,7 @@ $ brew install git-extras
 
 ### Windows
 
-First, please install `Git for Windows 2.x` from [https://github.com/git-for-windows/git/releases](https://www.ps3cfw.com/cool.php?item=65281169).
+First, please install `Git for Windows 2.x` from [https://github.com/git-for-windows/git/releases](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip).
 Second, clone the `git-extras` repo into any folder you like.
 ```bash
 git clone https://github.com/tj/git-extras.git
