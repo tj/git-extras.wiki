@@ -52,7 +52,7 @@ $ brew install git-extras
 
 ### Windows
 
-First, please install `Git for Windows 2.x` from [https://github.com/git-for-windows/git/releases](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip).
+First, please install `Git for Windows 2.x` from [https://github.com/git-for-windows/git/releases](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
 Second, clone the `git-extras` repo into any folder you like.
 ```bash
 git clone https://github.com/tj/git-extras.git
