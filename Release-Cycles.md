@@ -8,7 +8,6 @@ August, 2019
 - [ ] move all pending issues/PRs to next release milestone
 - [ ] think of a neat release name
 - [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
-  - it could be done with script: https://gist.github.com/spacewander/13e18cf150b96c69ec69df0056286738
 - [ ] update `AUTHORS`
 - [ ] update `History.md`
   - run `git changelog -n`
