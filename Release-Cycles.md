@@ -8,7 +8,7 @@ August, 2019
 - [ ] move all pending issues/PRs to next release milestone
 - [ ] think of a neat release name
 - [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
-- [ ] update `AUTHORS`
+- [ ] update `AUTHORS` via `git authors --list --no-email | awk '{ print "- "$0}' >> AUTHORS`
 - [ ] update `History.md`
   - run `git changelog -n`
   - change `n.n.n` to new release version
