@@ -1,13 +1,10 @@
 ### Frequency
 Aim for a new release every half year.
 
-### Next Projected Release
-August, 2019
-
 ### Release Checklist
-- [ ] move all pending issues/PRs to next release milestone
+- [ ] open an issue to notify that we are kicking off a new release ([example](https://github.com/tj/git-extras/issues/1173))
 - [ ] think of a neat release name
-- [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/4.0.0))
+- [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/7.3.0))
 - [ ] update `AUTHORS` via `git authors --list --no-email | awk '{ print "- "$0}' >> AUTHORS`
 - [ ] update `History.md`
   - run `git changelog -n`
@@ -19,5 +16,4 @@ August, 2019
   - description: list of changes; list all new commands and any breaking changes for any commands
 - [ ] publish release
 - [ ] bump `$VERSION` in `bin/git-extras` to next projected release version (ex: if new release version is `4.1.0`, next projected release version could be `4.2.0-dev`)
-- [ ] update Homebrew
-- [ ] notify all issues/PRs under new release milestone that issue/feature is now available via Homebrew
+- [ ] update Homebrew (we can wait for a volunteer from Homebrew community to do it)
