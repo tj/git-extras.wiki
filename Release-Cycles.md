@@ -5,7 +5,7 @@ Aim for a new release every half year.
 - [ ] open an issue to notify that we are kicking off a new release ([example](https://github.com/tj/git-extras/issues/1173))
 - [ ] think of a neat release name
 - [ ] look through all commits and create a list of changes for the release post ([example](https://github.com/tj/git-extras/releases/tag/7.3.0))
-- [ ] update `AUTHORS` via `git authors --list --no-email | awk '{ print "- "$0}' >> AUTHORS`
+- [ ] update `AUTHORS` via `git authors --list --no-email | awk '{ print "- "$0}' >> AUTHORS`, then remove the repeated authors.
 - [ ] update `History.md`
   - run `git changelog -n`
   - change `n.n.n` to new release version
