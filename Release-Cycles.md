@@ -8,11 +8,12 @@ Aim for a new release every half year.
   - run `git changelog -n`
   - change `n.n.n` to new release version
 - [ ] bump `$VERSION` in `bin/git-extras` to new release version
+- [ ] submit the release PR ([example](https://github.com/tj/git-extras/pull/1206))
 - [ ] think of a neat release name
-- [ ] make the release post ([example](https://github.com/tj/git-extras/releases/tag/7.3.0))
+- [ ] make the release post ([example](https://github.com/tj/git-extras/releases/tag/7.4.0))
   - tag version: new release version according to semver (ex: `0.0.0`)
   - release title: `Version 0.0.0 (release name)`
   - description: list of changes; list all new commands and any breaking changes for any commands
 - [ ] publish release
-- [ ] bump `$VERSION` in `bin/git-extras` to next projected release version (ex: if new release version is `4.1.0`, next projected release version could be `4.2.0-dev`)
+- [ ] bump `$VERSION` in `bin/git-extras` to next projected release version (ex: if new release version is `4.1.0`, next projected release version could be `4.2.0-dev`) ([example](https://github.com/tj/git-extras/pull/1207))
 - [ ] update Homebrew (we can wait for a volunteer from Homebrew community to do it)
